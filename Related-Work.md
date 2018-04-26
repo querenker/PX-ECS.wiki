@@ -8,5 +8,5 @@
 * [Unity Manual](https://docs.unity3d.com/Manual/index.html?_ga=2.32611774.1839067570.1524745464-909919253.1508330255)
 * [Unity ECS Playlist](https://www.youtube.com/watch?v=aFFLEiDr3T0&list=PLX2vGYjWbI0S8ujCJKYT-mIZf7YCuF-Ka)
 
-## ECS
-* [ECS Projects on GitHub](https://github.com/topics/entity-component-system)
+## ECS Projects 
+* [ECS on GitHub](https://github.com/topics/entity-component-system)
