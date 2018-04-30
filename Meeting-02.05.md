@@ -8,6 +8,8 @@ ECS:
 
 - entities are iterable by included components
 
+- systems are running, operate on related entities
+
 - component usually only data, but special case: script
 
 - entities basically only container with ids, one entity for every game object
