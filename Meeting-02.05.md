@@ -1,3 +1,13 @@
+ECS:
+
+- ECS is not oop, but can be part of oop system
+
+- multiple systems
+
+- component usually only data, but special case: script
+
+- entities basically only container with ids, one entity for every game object
+
 Questions:
 
 - should users only modify the program with code or are buttons ok?
