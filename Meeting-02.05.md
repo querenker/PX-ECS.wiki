@@ -4,6 +4,8 @@ ECS:
 
 - multiple systems
 
+- entities have components
+
 - entities are iterable by included components
 
 - component usually only data, but special case: script
