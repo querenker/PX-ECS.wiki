@@ -4,6 +4,8 @@ ECS:
 
 - multiple systems
 
+- entities are iterable by included components
+
 - component usually only data, but special case: script
 
 - entities basically only container with ids, one entity for every game object
