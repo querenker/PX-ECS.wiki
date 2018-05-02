@@ -26,4 +26,4 @@ Ideas:
 
 - Jump n Run
 
-- like a game? (unity tutorial) -> probably not neough time
+- like a game? (unity tutorial) -> probably not enough time
