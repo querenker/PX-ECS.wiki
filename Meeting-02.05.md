@@ -16,11 +16,11 @@ ECS:
 
 Questions:
 
-- should users only modify the program with code or are buttons ok?
+- should users only modify the program with code or are buttons ok? -> ok
 
-- should we shortly contrast related concepts? (inheritance as alternative, observer/strategy as similiar-but-not-the-same)
+- should we shortly contrast related concepts? (inheritance as alternative, observer/strategy as similiar-but-not-the-same) -> inheritance
 
-- private GitHub? swa GitHub? Access for them?
+- private GitHub? swa GitHub? Access for them? -> ok, mail with link
 
 Ideas:
 
